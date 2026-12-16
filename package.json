@@ -1,0 +1,27 @@
+{
+  "name": "apple-id-balance-clear-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Open datasets (11 App Store regions × 13 tiers, US 51-state & Canada 13-province digital sales tax), exact integer DP clearing planner, and 4-language Apple Support forfeiture templates.",
+  "homepage": "https://balanceclear.net",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "plan": "node cli/plan.mjs",
+    "test": "node tests/verify-planner.mjs"
+  },
+  "keywords": [
+    "apple-id",
+    "apple-account",
+    "app-store",
+    "gift-card-balance",
+    "sales-tax",
+    "us-tax-free-states",
+    "canada-gst-hst",
+    "dynamic-programming",
+    "frobenius-coin-problem"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "Apple Support Free Apple Account Balance Forfeiture Templates (4 Languages)",
+  "publisher": "Balance Clear",
+  "sourceUrl": "https://balanceclear.net/spend-0-01-apple-id-balance?utm_source=github&utm_medium=dataset",
+  "updatedAt": "2026-12-16",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "supportPortal": "https://getsupport.apple.com",
+  "templates": [
+    {
+      "code": "en",
+      "label": "English",
+      "text": "Hello! I would like to change the country/region of my Apple Account, but I have a small remaining store balance that prevents me from switching. Could you please zero out my remaining Apple Account balance? I confirm that I agree to forfeit the remaining balance. Thank you!"
+    },
+    {
+      "code": "zh",
+      "label": "简体中文",
+      "text": "你好，我计划更改我的 Apple 账户（Apple ID）所在的国家或地区，但账户里还有一笔无法完全消费掉的小额剩余余额。麻烦帮我将当前账户中的剩余余额清零（我确认自愿放弃该笔余额），非常感谢！"
+    },
+    {
+      "code": "ja",
+      "label": "日本語",
+      "text": "こんにちは。Apple Accountの国または地域を変更したいのですが、アカウントに少額の残高が残っているため変更できません。残高を放棄することに同意しますので、残高をゼロにクリアしていただけますでしょうか？よろしくお願いいたします。"
+    },
+    {
+      "code": "ru",
+      "label": "Русский",
+      "text": "Здравствуйте! Я хочу изменить страну/регион моего аккаунта Apple, но на счёте остался небольшой остаток, который не позволяет сменить регион. Пожалуйста, обнулите остаток на моём Apple ID — я подтверждаю согласие на списание остатка. Спасибо!"
+    }
+  ]
+}

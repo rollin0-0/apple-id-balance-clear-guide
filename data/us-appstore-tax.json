@@ -1,0 +1,619 @@
+{
+  "name": "US App Store Digital Sales Tax by State (50 States + DC)",
+  "publisher": "Balance Clear",
+  "sourceUrl": "https://balanceclear.net/us-sales-tax?utm_source=github&utm_medium=dataset",
+  "updatedAt": "2026-12-16",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "currency": "USD",
+  "taxFreeStates": [
+    "OR",
+    "DE",
+    "MT",
+    "NH",
+    "AK"
+  ],
+  "disclaimer": "Reference estimates for digital App Store purchases based on state + typical local sales tax rules. Final tax is calculated by Apple at checkout based on full billing ZIP code.",
+  "jurisdictions": [
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "nameZh": "俄勒冈州",
+      "taxFree": true,
+      "estimatedRatePercent": 0,
+      "rateRange": "0%",
+      "majorCities": [
+        "Portland",
+        "Eugene",
+        "Salem"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "nameZh": "特拉华州",
+      "taxFree": true,
+      "estimatedRatePercent": 0,
+      "rateRange": "0%",
+      "majorCities": [
+        "Wilmington",
+        "Dover",
+        "Newark"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "nameZh": "蒙大拿州",
+      "taxFree": true,
+      "estimatedRatePercent": 0,
+      "rateRange": "0%",
+      "majorCities": [
+        "Billings",
+        "Missoula",
+        "Bozeman"
+      ]
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "nameZh": "新罕布什尔州",
+      "taxFree": true,
+      "estimatedRatePercent": 0,
+      "rateRange": "0%",
+      "majorCities": [
+        "Manchester",
+        "Nashua",
+        "Concord"
+      ]
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "nameZh": "阿拉斯加州",
+      "taxFree": true,
+      "estimatedRatePercent": 0,
+      "rateRange": "0%",
+      "majorCities": [
+        "Anchorage",
+        "Fairbanks",
+        "Juneau"
+      ]
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "nameZh": "华盛顿州",
+      "taxFree": false,
+      "estimatedRatePercent": 10.1,
+      "rateRange": "6.5% ~ 10.5%",
+      "majorCities": [
+        "Seattle",
+        "Bellevue",
+        "Tacoma"
+      ]
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "nameZh": "纽约州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.875,
+      "rateRange": "4.0% ~ 8.875%",
+      "majorCities": [
+        "NYC",
+        "Manhattan",
+        "Brooklyn",
+        "Buffalo"
+      ]
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "nameZh": "德克萨斯州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.25,
+      "rateRange": "6.25% ~ 8.25%",
+      "majorCities": [
+        "Houston",
+        "Dallas",
+        "Austin"
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "California",
+      "nameZh": "加利福尼亚州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.25,
+      "rateRange": "0% / 7.25%+",
+      "majorCities": [
+        "LA",
+        "Los Angeles",
+        "San Francisco",
+        "SF",
+        "San Jose",
+        "San Diego"
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "nameZh": "伊利诺伊州",
+      "taxFree": false,
+      "estimatedRatePercent": 10.25,
+      "rateRange": "6.25% ~ 10.25%",
+      "majorCities": [
+        "Chicago"
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "nameZh": "宾夕法尼亚州",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0% ~ 8.0%",
+      "majorCities": [
+        "Philadelphia",
+        "Pittsburgh"
+      ]
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "nameZh": "新泽西州",
+      "taxFree": false,
+      "estimatedRatePercent": 6.625,
+      "rateRange": "6.625%",
+      "majorCities": [
+        "Jersey City",
+        "Princeton"
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "nameZh": "马萨诸塞州",
+      "taxFree": false,
+      "estimatedRatePercent": 6.25,
+      "rateRange": "6.25%",
+      "majorCities": [
+        "Boston",
+        "Cambridge"
+      ]
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "nameZh": "佛罗里达州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "6.0% ~ 7.5%",
+      "majorCities": [
+        "Miami",
+        "Orlando",
+        "Tampa"
+      ]
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "nameZh": "俄亥俄州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.5,
+      "rateRange": "5.75% ~ 8.0%",
+      "majorCities": [
+        "Columbus",
+        "Cleveland",
+        "Cincinnati"
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "nameZh": "佐治亚州",
+      "taxFree": false,
+      "estimatedRatePercent": 8,
+      "rateRange": "4.0% ~ 8.9%",
+      "majorCities": [
+        "Atlanta"
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "nameZh": "北卡罗来纳州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.25,
+      "rateRange": "4.75% ~ 7.5%",
+      "majorCities": [
+        "Charlotte",
+        "Raleigh"
+      ]
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "nameZh": "密歇根州",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0%",
+      "majorCities": [
+        "Detroit",
+        "Ann Arbor"
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "nameZh": "弗吉尼亚州",
+      "taxFree": false,
+      "estimatedRatePercent": 5.3,
+      "rateRange": "5.3% ~ 7.0%",
+      "majorCities": [
+        "Richmond",
+        "Arlington"
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "nameZh": "亚利桑那州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.6,
+      "rateRange": "5.6% ~ 10.7%",
+      "majorCities": [
+        "Phoenix",
+        "Tucson"
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "nameZh": "科罗拉多州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.81,
+      "rateRange": "2.9% ~ 11.2%",
+      "majorCities": [
+        "Denver",
+        "Boulder"
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "nameZh": "明尼苏达州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.875,
+      "rateRange": "6.875% ~ 9.0%",
+      "majorCities": [
+        "Minneapolis"
+      ]
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "nameZh": "威斯康星州",
+      "taxFree": false,
+      "estimatedRatePercent": 5.5,
+      "rateRange": "5.0% ~ 7.9%",
+      "majorCities": [
+        "Milwaukee",
+        "Madison"
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "nameZh": "田纳西州",
+      "taxFree": false,
+      "estimatedRatePercent": 9.55,
+      "rateRange": "7.0% ~ 9.75%",
+      "majorCities": [
+        "Nashville",
+        "Memphis"
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "nameZh": "马里兰州",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0%",
+      "majorCities": [
+        "Baltimore"
+      ]
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "nameZh": "华盛顿特区",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0%",
+      "majorCities": [
+        "Washington DC",
+        "D.C."
+      ]
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "nameZh": "康涅狄格州",
+      "taxFree": false,
+      "estimatedRatePercent": 6.35,
+      "rateRange": "6.35%",
+      "majorCities": [
+        "New Haven"
+      ]
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "nameZh": "内华达州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.375,
+      "rateRange": "6.85% ~ 8.375%",
+      "majorCities": [
+        "Las Vegas",
+        "Reno"
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "nameZh": "印第安纳州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "7.0%",
+      "majorCities": [
+        "Indianapolis"
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "nameZh": "密苏里州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.2,
+      "rateRange": "4.225% ~ 10.1%",
+      "majorCities": [
+        "St. Louis"
+      ]
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "nameZh": "犹他州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.25,
+      "rateRange": "6.1% ~ 9.05%",
+      "majorCities": [
+        "Salt Lake City"
+      ]
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "nameZh": "夏威夷州",
+      "taxFree": false,
+      "estimatedRatePercent": 4.5,
+      "rateRange": "4.0% ~ 4.5%",
+      "majorCities": [
+        "Honolulu"
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "nameZh": "阿拉巴马州",
+      "taxFree": false,
+      "estimatedRatePercent": 9,
+      "rateRange": "4.0% ~ 11.0%",
+      "majorCities": [
+        "Birmingham"
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "nameZh": "阿肯色州",
+      "taxFree": false,
+      "estimatedRatePercent": 9.5,
+      "rateRange": "6.5% ~ 11.5%",
+      "majorCities": [
+        "Little Rock"
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "nameZh": "爱达荷州",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0% ~ 9.0%",
+      "majorCities": [
+        "Boise"
+      ]
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "nameZh": "爱荷华州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "6.0% ~ 7.0%",
+      "majorCities": [
+        "Des Moines"
+      ]
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "nameZh": "堪萨斯州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.7,
+      "rateRange": "6.5% ~ 10.5%",
+      "majorCities": [
+        "Wichita"
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "nameZh": "肯塔基州",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0%",
+      "majorCities": [
+        "Louisville"
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "nameZh": "路易斯安那州",
+      "taxFree": false,
+      "estimatedRatePercent": 9.55,
+      "rateRange": "4.45% ~ 11.45%",
+      "majorCities": [
+        "New Orleans"
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "nameZh": "缅因州",
+      "taxFree": false,
+      "estimatedRatePercent": 5.5,
+      "rateRange": "5.5%",
+      "majorCities": [
+        "Portland",
+        "Augusta"
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "nameZh": "密西西比州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "7.0% ~ 8.0%",
+      "majorCities": [
+        "Jackson"
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "nameZh": "内布拉斯加州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "5.5% ~ 7.5%",
+      "majorCities": [
+        "Omaha"
+      ]
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "nameZh": "新墨西哥州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.8,
+      "rateRange": "5.0% ~ 9.0%",
+      "majorCities": [
+        "Albuquerque"
+      ]
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "nameZh": "北达科他州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "5.0% ~ 8.5%",
+      "majorCities": [
+        "Fargo"
+      ]
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "nameZh": "俄克拉荷马州",
+      "taxFree": false,
+      "estimatedRatePercent": 8.9,
+      "rateRange": "4.5% ~ 11.5%",
+      "majorCities": [
+        "Oklahoma City"
+      ]
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "nameZh": "罗德岛州",
+      "taxFree": false,
+      "estimatedRatePercent": 7,
+      "rateRange": "7.0%",
+      "majorCities": [
+        "Providence"
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "nameZh": "南卡罗来纳州",
+      "taxFree": false,
+      "estimatedRatePercent": 7.5,
+      "rateRange": "6.0% ~ 9.0%",
+      "majorCities": [
+        "Charleston"
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "nameZh": "南达科他州",
+      "taxFree": false,
+      "estimatedRatePercent": 6.2,
+      "rateRange": "4.2% ~ 6.5%",
+      "majorCities": [
+        "Sioux Falls"
+      ]
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "nameZh": "佛蒙特州",
+      "taxFree": false,
+      "estimatedRatePercent": 6,
+      "rateRange": "6.0% ~ 7.0%",
+      "majorCities": [
+        "Burlington"
+      ]
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "nameZh": "西弗吉尼亚州",
+      "taxFree": false,
+      "estimatedRatePercent": 6.5,
+      "rateRange": "6.0% ~ 7.0%",
+      "majorCities": [
+        "Charleston",
+        "Morgantown"
+      ]
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "nameZh": "怀俄明州",
+      "taxFree": false,
+      "estimatedRatePercent": 5.4,
+      "rateRange": "4.0% ~ 6.0%",
+      "majorCities": [
+        "Cheyenne"
+      ]
+    }
+  ]
+}

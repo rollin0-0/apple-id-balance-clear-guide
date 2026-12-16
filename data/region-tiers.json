@@ -1,0 +1,1045 @@
+{
+  "name": "App Store Lowest 13 Consumable Price Tiers & Exact Balance-Zeroing Thresholds",
+  "publisher": "Balance Clear",
+  "sourceUrl": "https://balanceclear.net/?utm_source=github&utm_medium=dataset",
+  "iosAppUrl": "https://apps.apple.com/app/apple-store/id6841493717?pt=119076084&ct=github_dataset&mt=8",
+  "updatedAt": "2026-12-16",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "methodology": "Exact dynamic programming (integer knapsack / Frobenius coin problem) over App Store Connect’s lowest 13 consumable price tiers. Live prices in the iOS app are fetched from Apple StoreKit 2 at checkout time.",
+  "regions": [
+    {
+      "code": "USA",
+      "currencyCode": "USD",
+      "currencySymbol": "$",
+      "nameEn": "United States (US)",
+      "nameZh": "美国 (美区)",
+      "taxIncluded": false,
+      "taxBasis": "0% sales tax (tax-free US states)",
+      "stepUnit": "$0.01",
+      "lowestTier": "$0.29",
+      "highestTier": "$1.19",
+      "largestUnreachable": "$2.30",
+      "exactZeroFrom": "$2.31",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "0.29",
+          "formatted": "$0.29"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "0.39",
+          "formatted": "$0.39"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "0.49",
+          "formatted": "$0.49"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "0.59",
+          "formatted": "$0.59"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "0.69",
+          "formatted": "$0.69"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "0.79",
+          "formatted": "$0.79"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "0.89",
+          "formatted": "$0.89"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "0.90",
+          "formatted": "$0.90"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "0.95",
+          "formatted": "$0.95"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "0.99",
+          "formatted": "$0.99"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "1.00",
+          "formatted": "$1.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "1.09",
+          "formatted": "$1.09"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "1.19",
+          "formatted": "$1.19"
+        }
+      ]
+    },
+    {
+      "code": "CAN",
+      "currencyCode": "CAD",
+      "currencySymbol": "CA$",
+      "nameEn": "Canada (CA)",
+      "nameZh": "加拿大 (加区)",
+      "taxIncluded": false,
+      "taxBasis": "5% federal GST (minimum in Canada)",
+      "stepUnit": "CA$0.01",
+      "lowestTier": "CA$0.29",
+      "highestTier": "CA$1.19",
+      "largestUnreachable": "CA$1.89",
+      "exactZeroFrom": "CA$1.90",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "0.29",
+          "formatted": "CA$0.29"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "0.39",
+          "formatted": "CA$0.39"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "0.49",
+          "formatted": "CA$0.49"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "0.59",
+          "formatted": "CA$0.59"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "0.69",
+          "formatted": "CA$0.69"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "0.79",
+          "formatted": "CA$0.79"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "0.89",
+          "formatted": "CA$0.89"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "0.90",
+          "formatted": "CA$0.90"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "0.95",
+          "formatted": "CA$0.95"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "0.99",
+          "formatted": "CA$0.99"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "1.00",
+          "formatted": "CA$1.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "1.09",
+          "formatted": "CA$1.09"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "1.19",
+          "formatted": "CA$1.19"
+        }
+      ]
+    },
+    {
+      "code": "CHN",
+      "currencyCode": "CNY",
+      "currencySymbol": "¥",
+      "nameEn": "China Mainland (CN)",
+      "nameZh": "中国大陆 (国区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "¥0.10",
+      "lowestTier": "¥1.00",
+      "highestTier": "¥5.00",
+      "largestUnreachable": "¥7.70",
+      "exactZeroFrom": "¥7.80",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "1.00",
+          "formatted": "¥1.00"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "1.50",
+          "formatted": "¥1.50"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "1.80",
+          "formatted": "¥1.80"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "2.00",
+          "formatted": "¥2.00"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "2.50",
+          "formatted": "¥2.50"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "2.80",
+          "formatted": "¥2.80"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "3.00",
+          "formatted": "¥3.00"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "3.50",
+          "formatted": "¥3.50"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "3.80",
+          "formatted": "¥3.80"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "4.00",
+          "formatted": "¥4.00"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "4.50",
+          "formatted": "¥4.50"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "4.80",
+          "formatted": "¥4.80"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "5.00",
+          "formatted": "¥5.00"
+        }
+      ]
+    },
+    {
+      "code": "JPN",
+      "currencyCode": "JPY",
+      "currencySymbol": "¥",
+      "nameEn": "Japan (JP)",
+      "nameZh": "日本 (日区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "¥10",
+      "lowestTier": "¥50",
+      "highestTier": "¥170",
+      "largestUnreachable": "¥40",
+      "exactZeroFrom": "¥50",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "50",
+          "formatted": "¥50"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "60",
+          "formatted": "¥60"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "70",
+          "formatted": "¥70"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "80",
+          "formatted": "¥80"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "90",
+          "formatted": "¥90"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "100",
+          "formatted": "¥100"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "110",
+          "formatted": "¥110"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "120",
+          "formatted": "¥120"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "130",
+          "formatted": "¥130"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "140",
+          "formatted": "¥140"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "150",
+          "formatted": "¥150"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "160",
+          "formatted": "¥160"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "170",
+          "formatted": "¥170"
+        }
+      ]
+    },
+    {
+      "code": "HKG",
+      "currencyCode": "HKD",
+      "currencySymbol": "HK$",
+      "nameEn": "Hong Kong (HK)",
+      "nameZh": "中国香港 (港区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "HK$1.00",
+      "lowestTier": "HK$2.00",
+      "highestTier": "HK$14.00",
+      "largestUnreachable": "HK$1.00",
+      "exactZeroFrom": "HK$2.00",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "2.00",
+          "formatted": "HK$2.00"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "3.00",
+          "formatted": "HK$3.00"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "4.00",
+          "formatted": "HK$4.00"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "5.00",
+          "formatted": "HK$5.00"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "6.00",
+          "formatted": "HK$6.00"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "7.00",
+          "formatted": "HK$7.00"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "8.00",
+          "formatted": "HK$8.00"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "9.00",
+          "formatted": "HK$9.00"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "10.00",
+          "formatted": "HK$10.00"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "11.00",
+          "formatted": "HK$11.00"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "12.00",
+          "formatted": "HK$12.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "13.00",
+          "formatted": "HK$13.00"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "14.00",
+          "formatted": "HK$14.00"
+        }
+      ]
+    },
+    {
+      "code": "TWN",
+      "currencyCode": "TWD",
+      "currencySymbol": "NT$",
+      "nameEn": "Taiwan (TW)",
+      "nameZh": "中国台湾 (台区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "NT$1",
+      "lowestTier": "NT$10",
+      "highestTier": "NT$49",
+      "largestUnreachable": "NT$61",
+      "exactZeroFrom": "NT$62",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "10",
+          "formatted": "NT$10"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "15",
+          "formatted": "NT$15"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "19",
+          "formatted": "NT$19"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "20",
+          "formatted": "NT$20"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "25",
+          "formatted": "NT$25"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "29",
+          "formatted": "NT$29"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "30",
+          "formatted": "NT$30"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "33",
+          "formatted": "NT$33"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "35",
+          "formatted": "NT$35"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "39",
+          "formatted": "NT$39"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "40",
+          "formatted": "NT$40"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "45",
+          "formatted": "NT$45"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "49",
+          "formatted": "NT$49"
+        }
+      ]
+    },
+    {
+      "code": "DEU",
+      "currencyCode": "EUR",
+      "currencySymbol": "€",
+      "nameEn": "Eurozone (EU)",
+      "nameZh": "欧元区 (德/法等)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "€0.01",
+      "lowestTier": "€0.29",
+      "highestTier": "€1.19",
+      "largestUnreachable": "€2.30",
+      "exactZeroFrom": "€2.31",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "0.29",
+          "formatted": "€0.29"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "0.39",
+          "formatted": "€0.39"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "0.49",
+          "formatted": "€0.49"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "0.59",
+          "formatted": "€0.59"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "0.69",
+          "formatted": "€0.69"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "0.79",
+          "formatted": "€0.79"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "0.89",
+          "formatted": "€0.89"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "0.90",
+          "formatted": "€0.90"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "0.95",
+          "formatted": "€0.95"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "0.99",
+          "formatted": "€0.99"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "1.00",
+          "formatted": "€1.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "1.09",
+          "formatted": "€1.09"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "1.19",
+          "formatted": "€1.19"
+        }
+      ]
+    },
+    {
+      "code": "GBR",
+      "currencyCode": "GBP",
+      "currencySymbol": "£",
+      "nameEn": "United Kingdom (UK)",
+      "nameZh": "英国 (英区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "£0.01",
+      "lowestTier": "£0.29",
+      "highestTier": "£1.19",
+      "largestUnreachable": "£2.30",
+      "exactZeroFrom": "£2.31",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "0.29",
+          "formatted": "£0.29"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "0.39",
+          "formatted": "£0.39"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "0.49",
+          "formatted": "£0.49"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "0.59",
+          "formatted": "£0.59"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "0.69",
+          "formatted": "£0.69"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "0.79",
+          "formatted": "£0.79"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "0.89",
+          "formatted": "£0.89"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "0.90",
+          "formatted": "£0.90"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "0.95",
+          "formatted": "£0.95"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "0.99",
+          "formatted": "£0.99"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "1.00",
+          "formatted": "£1.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "1.09",
+          "formatted": "£1.09"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "1.19",
+          "formatted": "£1.19"
+        }
+      ]
+    },
+    {
+      "code": "TUR",
+      "currencyCode": "TRY",
+      "currencySymbol": "₺",
+      "nameEn": "Türkiye (TR)",
+      "nameZh": "土耳其 (土区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "₺0.01",
+      "lowestTier": "₺2.99",
+      "highestTier": "₺10.00",
+      "largestUnreachable": "₺70.01",
+      "exactZeroFrom": "₺70.02",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "2.99",
+          "formatted": "₺2.99"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "3.99",
+          "formatted": "₺3.99"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "4.90",
+          "formatted": "₺4.90"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "4.99",
+          "formatted": "₺4.99"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "5.00",
+          "formatted": "₺5.00"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "5.99",
+          "formatted": "₺5.99"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "6.99",
+          "formatted": "₺6.99"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "7.99",
+          "formatted": "₺7.99"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "8.99",
+          "formatted": "₺8.99"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "9.00",
+          "formatted": "₺9.00"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "9.90",
+          "formatted": "₺9.90"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "9.99",
+          "formatted": "₺9.99"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "10.00",
+          "formatted": "₺10.00"
+        }
+      ]
+    },
+    {
+      "code": "IND",
+      "currencyCode": "INR",
+      "currencySymbol": "₹",
+      "nameEn": "India (IN)",
+      "nameZh": "印度 (印区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "₹1.00",
+      "lowestTier": "₹9.00",
+      "highestTier": "₹49.00",
+      "largestUnreachable": "₹41.00",
+      "exactZeroFrom": "₹42.00",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "9.00",
+          "formatted": "₹9.00"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "10.00",
+          "formatted": "₹10.00"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "15.00",
+          "formatted": "₹15.00"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "19.00",
+          "formatted": "₹19.00"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "20.00",
+          "formatted": "₹20.00"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "25.00",
+          "formatted": "₹25.00"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "29.00",
+          "formatted": "₹29.00"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "30.00",
+          "formatted": "₹30.00"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "35.00",
+          "formatted": "₹35.00"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "39.00",
+          "formatted": "₹39.00"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "40.00",
+          "formatted": "₹40.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "45.00",
+          "formatted": "₹45.00"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "49.00",
+          "formatted": "₹49.00"
+        }
+      ]
+    },
+    {
+      "code": "RUS",
+      "currencyCode": "RUB",
+      "currencySymbol": "₽",
+      "nameEn": "Russia (RU)",
+      "nameZh": "俄罗斯 (俄区)",
+      "taxIncluded": true,
+      "taxBasis": "Tax-inclusive",
+      "stepUnit": "₽1.00",
+      "lowestTier": "₽15.00",
+      "highestTier": "₽55.00",
+      "largestUnreachable": "₽81.00",
+      "exactZeroFrom": "₽82.00",
+      "tiers": [
+        {
+          "tier": "T01",
+          "coins": 10,
+          "price": "15.00",
+          "formatted": "₽15.00"
+        },
+        {
+          "tier": "T02",
+          "coins": 15,
+          "price": "19.00",
+          "formatted": "₽19.00"
+        },
+        {
+          "tier": "T03",
+          "coins": 20,
+          "price": "20.00",
+          "formatted": "₽20.00"
+        },
+        {
+          "tier": "T04",
+          "coins": 25,
+          "price": "25.00",
+          "formatted": "₽25.00"
+        },
+        {
+          "tier": "T05",
+          "coins": 30,
+          "price": "29.00",
+          "formatted": "₽29.00"
+        },
+        {
+          "tier": "T06",
+          "coins": 35,
+          "price": "30.00",
+          "formatted": "₽30.00"
+        },
+        {
+          "tier": "T07",
+          "coins": 40,
+          "price": "35.00",
+          "formatted": "₽35.00"
+        },
+        {
+          "tier": "T08",
+          "coins": 42,
+          "price": "39.00",
+          "formatted": "₽39.00"
+        },
+        {
+          "tier": "T09",
+          "coins": 45,
+          "price": "40.00",
+          "formatted": "₽40.00"
+        },
+        {
+          "tier": "T10",
+          "coins": 48,
+          "price": "45.00",
+          "formatted": "₽45.00"
+        },
+        {
+          "tier": "T11",
+          "coins": 50,
+          "price": "49.00",
+          "formatted": "₽49.00"
+        },
+        {
+          "tier": "T12",
+          "coins": 60,
+          "price": "50.00",
+          "formatted": "₽50.00"
+        },
+        {
+          "tier": "T13",
+          "coins": 65,
+          "price": "55.00",
+          "formatted": "₽55.00"
+        }
+      ]
+    }
+  ]
+}

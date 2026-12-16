@@ -1,0 +1,227 @@
+{
+  "name": "Canada App Store Digital Sales Tax by Province & Territory (GST / HST / PST / QST)",
+  "publisher": "Balance Clear",
+  "sourceUrl": "https://balanceclear.net/canada-sales-tax?utm_source=github&utm_medium=dataset",
+  "updatedAt": "2026-12-16",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "currency": "CAD",
+  "lowestTaxRegions": [
+    "AB",
+    "NT",
+    "NU",
+    "YT"
+  ],
+  "notes": [
+    "Canada has no 0% tax-free province; the 5% federal GST applies nationwide.",
+    "Nova Scotia (NS) reduced HST from 15% to 14% effective April 1, 2025."
+  ],
+  "jurisdictions": [
+    {
+      "code": "AB",
+      "name": "Alberta",
+      "nameFr": "Alberta",
+      "nameZh": "阿尔伯塔省",
+      "gstOnly": true,
+      "totalRatePercent": 5,
+      "breakdown": "GST 5%",
+      "minTaxedTier": "CA$0.30",
+      "exactZeroFrom": "CA$1.90",
+      "majorCities": [
+        "Calgary",
+        "Edmonton",
+        "Banff",
+        "Red Deer"
+      ]
+    },
+    {
+      "code": "NT",
+      "name": "Northwest Territories",
+      "nameFr": "Territoires du Nord-Ouest",
+      "nameZh": "西北地区",
+      "gstOnly": true,
+      "totalRatePercent": 5,
+      "breakdown": "GST 5%",
+      "minTaxedTier": "CA$0.30",
+      "exactZeroFrom": "CA$1.90",
+      "majorCities": [
+        "Yellowknife",
+        "NWT"
+      ]
+    },
+    {
+      "code": "NU",
+      "name": "Nunavut",
+      "nameFr": "Nunavut",
+      "nameZh": "努纳武特地区",
+      "gstOnly": true,
+      "totalRatePercent": 5,
+      "breakdown": "GST 5%",
+      "minTaxedTier": "CA$0.30",
+      "exactZeroFrom": "CA$1.90",
+      "majorCities": [
+        "Iqaluit"
+      ]
+    },
+    {
+      "code": "YT",
+      "name": "Yukon",
+      "nameFr": "Yukon",
+      "nameZh": "育空地区",
+      "gstOnly": true,
+      "totalRatePercent": 5,
+      "breakdown": "GST 5%",
+      "minTaxedTier": "CA$0.30",
+      "exactZeroFrom": "CA$1.90",
+      "majorCities": [
+        "Whitehorse"
+      ]
+    },
+    {
+      "code": "ON",
+      "name": "Ontario",
+      "nameFr": "Ontario",
+      "nameZh": "安大略省",
+      "gstOnly": false,
+      "totalRatePercent": 13,
+      "breakdown": "HST 13%",
+      "minTaxedTier": "CA$0.33",
+      "exactZeroFrom": "CA$2.61",
+      "majorCities": [
+        "Toronto",
+        "Ottawa",
+        "Mississauga",
+        "Markham",
+        "Richmond Hill",
+        "Waterloo",
+        "Hamilton"
+      ]
+    },
+    {
+      "code": "BC",
+      "name": "British Columbia",
+      "nameFr": "Colombie-Britannique",
+      "nameZh": "不列颠哥伦比亚省",
+      "gstOnly": false,
+      "totalRatePercent": 12,
+      "breakdown": "GST 5% + PST 7%",
+      "minTaxedTier": "CA$0.32",
+      "exactZeroFrom": "CA$2.36",
+      "majorCities": [
+        "Vancouver",
+        "Victoria",
+        "Richmond",
+        "Burnaby",
+        "Surrey",
+        "Coquitlam",
+        "Kelowna"
+      ]
+    },
+    {
+      "code": "QC",
+      "name": "Quebec",
+      "nameFr": "Québec",
+      "nameZh": "魁北克省",
+      "gstOnly": false,
+      "totalRatePercent": 14.975,
+      "breakdown": "GST 5% + QST 9.975%",
+      "minTaxedTier": "CA$0.33",
+      "exactZeroFrom": "CA$2.53",
+      "majorCities": [
+        "Montreal",
+        "Montréal",
+        "Quebec City",
+        "Québec",
+        "Laval",
+        "Gatineau"
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Saskatchewan",
+      "nameFr": "Saskatchewan",
+      "nameZh": "萨斯喀彻温省",
+      "gstOnly": false,
+      "totalRatePercent": 11,
+      "breakdown": "GST 5% + PST 6%",
+      "minTaxedTier": "CA$0.32",
+      "exactZeroFrom": "CA$1.91",
+      "majorCities": [
+        "Saskatoon",
+        "Regina"
+      ]
+    },
+    {
+      "code": "MB",
+      "name": "Manitoba",
+      "nameFr": "Manitoba",
+      "nameZh": "马尼托巴省",
+      "gstOnly": false,
+      "totalRatePercent": 12,
+      "breakdown": "GST 5% + PST 7%",
+      "minTaxedTier": "CA$0.32",
+      "exactZeroFrom": "CA$2.36",
+      "majorCities": [
+        "Winnipeg"
+      ]
+    },
+    {
+      "code": "NS",
+      "name": "Nova Scotia",
+      "nameFr": "Nouvelle-Écosse",
+      "nameZh": "新斯科舍省",
+      "gstOnly": false,
+      "totalRatePercent": 14,
+      "breakdown": "HST 14%",
+      "minTaxedTier": "CA$0.33",
+      "exactZeroFrom": "CA$2.06",
+      "majorCities": [
+        "Halifax"
+      ]
+    },
+    {
+      "code": "NB",
+      "name": "New Brunswick",
+      "nameFr": "Nouveau-Brunswick",
+      "nameZh": "新不伦瑞克省",
+      "gstOnly": false,
+      "totalRatePercent": 15,
+      "breakdown": "HST 15%",
+      "minTaxedTier": "CA$0.33",
+      "exactZeroFrom": "CA$2.43",
+      "majorCities": [
+        "Moncton",
+        "Fredericton",
+        "Saint John"
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Newfoundland and Labrador",
+      "nameFr": "Terre-Neuve-et-Labrador",
+      "nameZh": "纽芬兰与拉布拉多省",
+      "gstOnly": false,
+      "totalRatePercent": 15,
+      "breakdown": "HST 15%",
+      "minTaxedTier": "CA$0.33",
+      "exactZeroFrom": "CA$2.43",
+      "majorCities": [
+        "St. John's"
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "Prince Edward Island",
+      "nameFr": "Île-du-Prince-Édouard",
+      "nameZh": "爱德华王子岛省",
+      "gstOnly": false,
+      "totalRatePercent": 15,
+      "breakdown": "HST 15%",
+      "minTaxedTier": "CA$0.33",
+      "exactZeroFrom": "CA$2.43",
+      "majorCities": [
+        "Charlottetown",
+        "PEI"
+      ]
+    }
+  ]
+}
